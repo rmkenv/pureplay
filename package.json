@@ -1,0 +1,19 @@
+{
+  "name": "pureplay-market-briefing",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vercel dev",
+    "typecheck": "tsc --noEmit",
+    "run:daily": "tsx src/runner.ts daily",
+    "run:weekly": "tsx src/runner.ts weekly"
+  },
+  "dependencies": {
+    "@vercel/node": "5.3.24",
+    "tsx": "4.19.3",
+    "typescript": "5.8.3"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.21"
+  }
+}

@@ -1,0 +1,340 @@
+company_id,company,ticker,exchange,country,vertical,status,geo1000,geo1000_first_buy,website
+1,Greater Than AB,GREAT,STO,SE,ANALYTICS,listed,held,2014-06-12,https://greaterthan.eu
+3,Aisix Solutions Inc. (formerly Minerva Intelligence),AISX,CVE,CA,SPATIAL FINANCE,listed,held,2019-06-05,https://aisix.ca
+8,ATrack Technology Inc.,6465,TPEX,TW,ASSET TRACKING,listed,held,2015-11-20,https://atrack.com.tw
+9,AirIQ Inc.,IQ,CVE,CA,ASSET TRACKING,listed,held,2015-04-28,https://airiq.com
+12,BeWhere Holdings Inc.,BEW,CVE,CA,ASSET TRACKING,listed,held,2016-02-09,https://bewhere.com
+14,D.T.C. Enterprise PCL,DTCENT,SET,TH,ASSET TRACKING,listed,held,2022-12-15,https://dtc.co.th
+16,EROAD Ltd.,ERD,OTHER,NZ,ASSET TRACKING,listed,held,2014-08-14,https://eroad.com
+19,GTX Corp,GTXO,OTC,US,ASSET TRACKING,listed,held,2008-03-17,https://metalert.com
+20,GlobalSat WorldCom Corp.,3499,TPEX,TW,DEVICE,listed,held,2006-10-19,https://www.globalsat.com.tw/
+24,Karooooo Ltd. (Cartrack),KARO,NASDAQ,ZA,ASSET TRACKING,listed,held,2021-04-01,https://karooooo.com
+27,Microlise Group plc,SAAS,LSE,GB,ASSET TRACKING,listed,held,2021-07-22,https://microlise.com
+30,PT Teknologi Karya Digital Nusa Tbk,TRON,IDX,ID,INTELLIGENT TRANSPORT SYSTEMS,listed,held,2023-03-08,https://tkdn.co.id
+31,Queclink Wireless Solutions Co. Ltd.,300590,SHE,CN,DEVICE,listed,held,2017-01-11,https://queclink.com
+33,SmartDrive Inc.,5137,TYO,JP,ASSET TRACKING,listed,held,2022-12-15,https://smartdrive.co.jp
+36,TPL Trakker Ltd.,TPLT,PSX,PK,ASSET TRACKING,listed,held,2020-08-10,https://tpltrakker.com
+41,t42 IoT Tracking Solutions plc,TRAC,LSE,GB,ASSET TRACKING,listed,held,2013-02-27,https://t42.co.uk
+48,ACSL Ltd.,6232,TYO,JP,DATA - EO - DRONE,listed,held,2018-12-21,https://acsl.co.jp
+49,Aerodrome Group Ltd.,ARDM,TLV,IL,DATA - EO - DRONE,listed,held,2020-05-04,https://aerodrome-group.com
+50,Blue Innovation Co. Ltd.,5597,TYO,JP,DATA - EO - DRONE,listed,held,2023-12-12,https://blue-i.co.jp
+51,Cando Drones Ltd.,CNDO,TLV,IL,DATA - EO - DRONE,listed,held,2026-07-10,https://cando.co.il
+52,Chengdu JOUAV Automation Tech Co. Ltd. (Zongheng),688070,SHG,CN,DATA - EO - DRONE,listed,held,2021-02-10,https://jouav.com
+54,Liberaware Co. Ltd.,218A,TYO,JP,DATA - EO - DRONE,listed,held,2024-07-29,https://liberaware.co.jp
+66,Officina Stellare S.p.A.,OS,BIT,IT,DATA - EO - SATELLITE - LEGACY,listed,held,2019-06-26,https://officinastellare.com
+67,SOS Lab Co. Ltd.,464080,KOSDAQ,KR,DATA - LIDAR,listed,held,2024-06-25,https://soslab.co/
+68,Seyond Holdings Ltd.,2665,HKG,CN,DATA - LIDAR,listed,held,2025-12-10,https://seyond.com
+72,unerry Inc.,5034,TYO,JP,DATA - LOCATION AND MOBILITY,listed,held,2022-07-28,https://unerry.co.jp
+73,Aeeris Ltd,AER,ASX,AU,SPATIAL FINANCE,listed,held,2015-04-01,https://aeeris.com
+74,Klimator AB,KLIMAT,STO,SE,GEOSPATIAL SOFTWARE,listed,held,2021-02-22,https://klimator.se
+75,namR SA,ALNMR,EURONEXT,FR,DATA - LAND AND PROPERTY,listed,held,2021-06-15,https://namr.com
+84,Guideline Geo AB,GGEO,STO,SE,DATA - SURVEYING - TERRESTRIAL,listed,held,2020-08-24,https://guidelinegeo.com
+85,Monarch Surveyors and Engineering Consultants Ltd,MSECL,BSE,IN,CONSULTANCY,listed,held,2025-07-29,https://monarchconsultants.in
+91,PAPAGO Inc. (研勤),3632,TPEX,TW,DEVICE,listed,held,2011-01-11,https://www.papagoinc.com/
+92,Spacetalk Ltd.,SPA,ASX,AU,LOCATION BASED SERVICES,listed,held,2001-07-17,https://spacetalk.co
+93,Beijing LongRuan Technologies Inc.,688078,SHG,CN,GEOSPATIAL SOFTWARE,listed,held,2019-12-30,https://www.longruan.com/
+94,Beijing eGOVA Co. Ltd. (Digital Zhengtong),300075,SHE,CN,GEOSPATIAL SOFTWARE,listed,held,2010-04-27,https://egova.com.cn
+98,Beonic Ltd. (ex-Skyfii),BEO,ASX,AU,INDOOR,listed,held,2014-11-21,https://beonic.com
+103,Journeo plc,JNEO,LSE,GB,INTELLIGENT TRANSPORT SYSTEMS,listed,held,2015-04-30,https://journeo.com
+110,Netcad Yazilim A.S.,NETCD,BIST,TR,GEOSPATIAL SOFTWARE,listed,held,2026-02-05,https://netcad.com
+112,CaoCao Inc.,2643,HKG,CN,LOCATION BASED SERVICES,listed,held,2025-06-25,https://caocao.com.cn
+113,Chenqi Technology Ltd (Ruqi Mobility),9680,HKG,CN,LOCATION BASED SERVICES,listed,held,2024-07-10,https://www.ruqimobility.com/
+114,Dida Inc.,2559,HKG,CN,LOCATION BASED SERVICES,listed,held,2024-06-28,https://www.didapinche.com/
+115,Digital Mobility Solutions Lanka PLC (PickMe),PKME.N0000,CSE,LK,LOCATION BASED SERVICES,listed,held,2024-10-03,https://pickme.lk
+116,Geolocation Technology Inc.,4018,OTHER,JP,LOCATION BASED SERVICES,listed,held,2020-12-11,https://www.geolocation.co.jp/
+117,Jorudan Co. Ltd.,3710,TYO,JP,INTELLIGENT TRANSPORT SYSTEMS,listed,held,2003-04-16,https://jorudan.co.jp
+120,Safeture AB,SFTR,STO,SE,PUBLIC SAFETY & EMERGENCY LOCATION,listed,held,2014-10-15,https://safeture.com
+127,Shobunsha Holdings Inc.,9475,TYO,JP,MAP,listed,held,1999-03-05,https://mapple.co.jp
+135,Chengdu M&S Electronics Technology Co. Ltd.,688311,SHG,CN,"POSITIONING, NAVIGATION AND TIMING",listed,held,2020-07-31,https://microwave-signal.com
+136,RoyalTek Co. Ltd.,3306,TPEX,TW,DEVICE,listed,held,2005-07-05,https://www.royaltek.com/
+146,Big Technologies plc,BIG,LSE,GB,ASSET TRACKING,listed,held,2021-07-28,https://buddi.com
+150,SRT Marine Systems plc,SRT,LSE,GB,ASSET TRACKING,listed,held,2005-11-01,https://srt-marine.com
+169,Matrix Geo Solutions Ltd.,MGSL,NSE,IN,CONSULTANCY,listed,held,2025-09-30,https://matrix-geo.com
+171,4Mobility S.A.,4MB,WAR,PL,LOCATION BASED SERVICES,listed,held,2016-05-12,https://4mobility.pl
+172,Delimobil (Carsharing Russia),DELI,MISX,RU,LOCATION BASED SERVICES,listed,held,2024-02-07,https://delimobil.ru
+173,Whoosh Holding (Vush),WUSH,MISX,RU,LOCATION BASED SERVICES,listed,held,2022-12-14,https://whoosh.bike
+178,Duksan Navcours Co. Ltd.,266690,KRX,KR,"POSITIONING, NAVIGATION AND TIMING",listed,held,2026-09-30,https://navcours.com
+184,Telnet Holding SA,TLNET,BVMT,TN,DATA - EO - SATELLITE - NEW SPACE,listed,held,2021-03-22,https://challengeone.space
+185,Smart Radar System,424960,KOSDAQ,KR,DATA - PERCEPTION,listed,held,2023-08-22,https://smartradarsystem.com
+190,Nearthlab Inc.,417030,KOSDAQ,KR,DATA - EO - DRONE,listed,held,2026-08-24,https://nearthlab.com
+193,Shaanxi Tianrun Technology Co. Ltd.,920564,BJSE,CN,GEOSPATIAL SOFTWARE,listed,held,2022-06-17,https://www.trgis.com/
+195,Aegis (이지스),261520,KOSDAQ,KR,GEOSPATIAL SOFTWARE,listed,held,2025-12-11,https://egiskorea.com
+196,Kingwaytek Technology Co. Ltd.,6516,TPEX,TW,MAP,listed,held,2019-05-06,https://www.kingwaytek.com/
+234,Arbe Robotics Ltd.,ARBE,TLV,IL,DATA - PERCEPTION,listed,held,2021-10-06,https://arberobotics.com/
+235,Foresight Autonomous Holdings Ltd.,FRSX,NASDAQ,IL,DATA - PERCEPTION,listed,held,2017-06-15,
+236,Aurrigo International plc,AURR,LSE,GB,AUTONOMOUS SYSTEMS,listed,held,2022-09-15,https://aurrigo.com/
+237,CiDi Inc. (Xidi Zhijia),3881,HKG,CN,AUTONOMOUS SYSTEMS,listed,held,2025-12-19,https://www.cidi.ai/
+238,Momenta Global Ltd.,6880,HKG,CN,AUTONOMOUS SYSTEMS,listed,held,2026-07-01,https://momenta.ai/
+239,Uisee Technologies (Beijing) Co. Ltd.,1511,HKG,CN,AUTONOMOUS SYSTEMS,listed,held,2026-05-20,https://www.uisee.com/
+262,Primoco UAV SE,PRIUA,PRA,CZ,AUTONOMOUS SYSTEMS,listed,held,2019-01-09,https://uav-stol.com
+269,Serve Robotics Inc,SERV,NASDAQ,US,AUTONOMOUS SYSTEMS,listed,held,2024-04-18,https://www.serverobotics.com/
+271,Rantizo (formerly SKK Holdings),RNTZ,NASDAQ,US,PRECISION AGRICULTURE,listed,held,2024-10-08,https://www.rantizo.com/
+272,GEOSAT Aerospace & Technology Inc.,8495,TPEX,TW,PRECISION AGRICULTURE,listed,exited,2016-08-08,
+273,"Shanghai UbiNavi Technology Co., Ltd. (上海普适导航科技股份有限公司)",831330,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",listed,held,2015-02-10,https://www.ubinavi.com.cn/
+274,山维科技 (山维科技),836870,NEEQ,CN,GEOSPATIAL SOFTWARE,listed,held,2017-07-03,http://www.sunwaysurvey.com.cn/
+280,Runxi Technology (润溪科技; listed as 江苏星月测绘科技股份有限公司),832510,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,listed,held,2019-02-25,http://www.jsxych.com
+284,苏州新阳升科技股份有限公司 (新阳升),832226,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",listed,held,2017-08-28,
+285,北京中斗科技股份有限公司 (中斗科技),833594,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",listed,held,2015-12-18,
+286,华浩博达（北京）科技股份有限公司 (华浩科技),836098,NEEQ,CN,GEOSPATIAL SOFTWARE,listed,held,2016-10-25,
+287,新诺北斗航科信息技术（厦门）股份有限公司 (新诺北斗),836189,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",listed,held,2016-05-24,https://www.xinuo.com/
+288,西安大地测绘股份有限公司 (大地测绘),836742,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,listed,held,2020-02-24,https://www.dadisurvey.com/
+289,北京九天利建信息技术股份有限公司 (九天利建),837189,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",listed,held,2016-11-04,http://www.novsky.com
+290,广东中冶地理信息股份有限公司 (中冶地信),837336,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,listed,held,2017-12-15,https://mccgis.com
+291,黑龙江华睿智慧国土科技开发股份有限公司 (华睿国土),839330,NEEQ,CN,DATA - LAND AND PROPERTY,listed,held,2019-12-17,
+293,淮北九天测绘股份有限公司 (九天测绘),873227,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,listed,held,2020-07-16,
+294,黑龙江广森测绘科技股份有限公司 (广森科技),873397,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,listed,held,2021-09-02,
+295,武汉光谷信息技术股份有限公司 (光谷信息),430161,NEEQ,CN,GEOSPATIAL SOFTWARE,listed,held,2012-11-06,https://www.cnovit.com
+298,联适技术,874911,NEEQ,CN,PRECISION AGRICULTURE,listed,held,2025-12-01,https://www.allynav.cn/
+299,广州建通测绘地理信息技术股份有限公司 (建通测绘),832255,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,listed,held,2015-12-23,
+313,LoJack Corp,LOJN,NASDAQ,US,ASSET TRACKING,delisted,exited,2000-01-03,https://lojack.com
+314,MiX Telematics Ltd.,MIXT,NYSE,ZA,ASSET TRACKING,delisted,exited,2013-08-09,https://mixtelematics.com
+315,Mobile Create Co. Ltd.,3669,TYO,JP,ASSET TRACKING,delisted,exited,2012-12-19,https://web.archive.org/web/20230127083507/https://www.mcinc-products.jp/
+317,Pointer Telocation Ltd.,PNTR,NASDAQ,IL,ASSET TRACKING,delisted,exited,2000-01-03,https://web.archive.org/web/20190525024021/https://www.pointer.com/
+319,Balyo S.A.,BALYO,EURONEXT,FR,AUTONOMOUS SYSTEMS,delisted,exited,2017-06-09,https://balyo.com
+320,Navya S.A.,NAVYA,EURONEXT,FR,AUTONOMOUS SYSTEMS,delisted,exited,2018-07-24,https://navya.tech
+321,RIB Software SE,RIB,XETR,DE,BIM,delisted,exited,2011-02-08,https://rib-software.com
+328,Japan Asia Group Ltd. (Kokusai Kogyo),3751,TYO,JP,DATA - EO - AERIAL IMAGERY,delisted,exited,2004-10-12,https://www.kkc.co.jp/
+329,Spookfish Ltd.,SFI,ASX,AU,DATA - EO - AERIAL IMAGERY,delisted,exited,2015-02-05,https://web.archive.org/web/20190821132340/https://www.spookfish.com/
+330,exactEarth Ltd,XCT,TSE,CA,DATA - EO - SATELLITE - NEW SPACE,delisted,exited,2016-02-09,https://exactearth.com
+331,FLYHT Aerospace Solutions Ltd.,FLY,CVE,CA,ASSET TRACKING,delisted,exited,2012-05-17,https://flyht.com
+333,Lowrance Electronics Inc,LEIX,NASDAQ,US,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,1986-12-24,https://lowrance.com
+336,Iteris Inc,ITI,NASDAQ,US,INTELLIGENT TRANSPORT SYSTEMS,delisted,exited,2019-06-05,https://iteris.com
+337,Q-Free ASA,QFR,OSL,NO,INTELLIGENT TRANSPORT SYSTEMS,delisted,exited,2003-03-31,https://www.q-free.com/
+338,Trafficmaster plc,TFC,LSE,GB,ASSET TRACKING,delisted,exited,1994-04-07,https://web.archive.org/web/20110202205828/http://www.trafficmaster.co.uk/
+342,Information Services Corp,ISC,TSE,CA,DATA - LAND AND PROPERTY,delisted,exited,2013-07-09,https://isc.ca
+343,Teranet Income Fund,TF.UN,TSE,CA,DATA - LAND AND PROPERTY,delisted,exited,2006-06-16,https://teranet.ca
+345,MapQuest.com Inc,MQST,NASDAQ,US,MAP,delisted,exited,1999-05-04,https://mapquest.com
+346,Smallworldwide plc (Smallworld),SWLDY,NASDAQ,GB,GEOSPATIAL SOFTWARE,delisted,exited,1996-11-15,https://web.archive.org/web/20000519214427/http://www.smallworld.co.uk:80/
+348,NovAtel Inc,NGPS,NASDAQ,CA,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,1997-02-04,https://novatel.com
+350,Symmetricom Inc,SYMM,NASDAQ,US,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2005-10-31,https://web.archive.org/web/20130907142156/http://www.symmetricom.com:80/
+351,AgJunction Inc (ex-Hemisphere GPS),AJX,TSE,CA,PRECISION AGRICULTURE,delisted,exited,2013-05-29,https://web.archive.org/web/20191221190909/https://www.agjunction.com/
+353,Intrado Inc,TRDO,NASDAQ,US,PUBLIC SAFETY & EMERGENCY LOCATION,delisted,exited,1998-06-24,https://intrado.com
+355,SiRF Technology Holdings,SIRF,NASDAQ,US,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2004-04-22,https://web.archive.org/web/20090314052827/http://www.sirf.com/
+360,Windward Ltd,WNWD,LSE,IL,ANALYTICS,delisted,exited,2021-12-07,https://windward.ai
+361,Trakm8 Holdings plc,TRAK,LSE,GB,ASSET TRACKING,delisted,exited,2005-11-29,https://trakm8.com
+362,Civitanavi Systems S.p.A.,CNS,BIT,IT,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2022-02-17,https://civitanavi.com
+364,BSM Technologies Inc,GPS,TSE,CA,ASSET TRACKING,delisted,exited,2015-10-06,http://web.archive.org/web/20171231180802/http://bsmtechnologies.com:80/
+365,DigiCore Holdings Ltd. (Ctrack),DGC,JSE,ZA,ASSET TRACKING,delisted,exited,2000-01-04,https://ctrack.com
+366,Transics International,TRAN,EURONEXT,BE,ASSET TRACKING,delisted,exited,2007-06-13,https://web.archive.org/web/20150102112047/http://www.transics.com:80/
+368,Getmapping plc,GMP,LSE,GB,DATA - EO - AERIAL IMAGERY,delisted,exited,2000-04-07,https://getmapping.co.uk
+369,Airobotics Ltd.,AIRO,TLV,IL,DATA - EO - DRONE,delisted,exited,2021-09-22,https://airoboticsdrones.com
+370,RP Data Ltd.,RPX,ASX,AU,DATA - LAND AND PROPERTY,delisted,exited,2006-12-15,https://web.archive.org/web/20130902103601/http://www.rpdata.com/
+374,NAVTEQ Corp,NVT,NYSE,US,MAP,delisted,exited,2004-08-06,https://web.archive.org/web/20080123004454/http://www.navteq.com/
+375,@Road Inc,ARDI,NASDAQ,US,ASSET TRACKING,delisted,exited,2000-09-28,http://web.archive.org/web/20070104051216/http://www.atroad.com:80/
+376,Webtech Wireless Inc,WEW,TSE,CA,ASSET TRACKING,delisted,exited,2014-07-29,https://web.archive.org/web/20121222195129/http://www.webtechwireless.com/
+377,Analytical Surveys Inc,ANLT,NASDAQ,US,CONSULTANCY,delisted,exited,1989-03-20,http://web.archive.org/web/20040615072449/http://analyticalsurveys.com:80/
+379,XRS Corp,XRSC,NASDAQ,US,ASSET TRACKING,delisted,exited,1996-08-23,https://en.wikipedia.org/wiki/XRS_Corporation
+390,OnTheMarket plc,OTMP,LSE,GB,GEOSPATIAL SOFTWARE,delisted,exited,2018-02-09,https://www.onthemarket.com/
+391,Trade Me Group Ltd,TME,NZX,NZ,LOCATION BASED SERVICES,delisted,exited,2011-12-13,https://www.trademe.co.nz/
+401,Surveying and Minerals JSC (SURMINCO),SUM,UPCOM,VN,DATA - SURVEYING - TERRESTRIAL,delisted,exited,2018-01-05,http://web.archive.org/web/20100913003201/http://www.surminco.com.vn/
+408,Vicinity Corp,VCNT,NASDAQ,US,MAP,delisted,exited,2000-02-09,https://web.archive.org/web/20021122043205/http://www.vicinity.com/
+409,"Traffic.com, Inc.",TRFC,NASDAQ,US,DATA - LOCATION AND MOBILITY,delisted,exited,2006-01-25,https://web.archive.org/web/20070101133427/http://www.traffic.com/
+410,"HUGHES Telematics, Inc. (formerly Polaris Acquisition Corp.)",HTC,AMEX,US,ASSET TRACKING,delisted,exited,2008-01-11,http://web.archive.org/web/20111230031521/http://hughestelematics.com:80/
+412,LeddarTech Holdings Inc.,LDTC,NASDAQ,CA,DATA - PERCEPTION,delisted,exited,2023-12-22,https://leddartech.com
+413,Veoneer Inc.,VNE,NYSE,US,DATA - PERCEPTION,delisted,exited,2018-07-02,https://web.archive.org/web/20180706081053/http://www.veoneer.com:80/
+416,Eagle-i Holdings plc,EGI.AIM,AIM,GB,ASSET TRACKING,delisted,exited,2000-10-13,https://web.archive.org/web/20140207182328/http://www.eagle-i.com/
+419,De Rouck Geomatics SA (De Rouck Geo),ALROU,EURONEXT,BE,MAP,delisted,exited,2006-07-10,https://web.archive.org/web/20140104154006/http://derouckgeomatics.com/
+420,China TransInfo Technology Corp.,CTFO,NASDAQ,CN,INTELLIGENT TRANSPORT SYSTEMS,delisted,exited,2008-07-29,https://web.archive.org/web/20121031061534/http://www.chinatransinfo.com/
+430,"Benthos, Inc.",BTHS,NASDAQ,US,DATA - SURVEYING - HYDROGRAPHIC,delisted,exited,2000-01-03,http://web.archive.org/web/20041230051213/http://www.benthos.com:80/
+435,Integrated Spatial Information Solutions / PlanGraphics,ISSS,NASDAQ,US,CONSULTANCY,delisted,exited,1997-09-22,http://web.archive.org/web/20090105231922/http://www.plangraphics.com:80/
+440,Minorplanet Systems plc,MINORPLANET,LSE,GB,ASSET TRACKING,delisted,exited,1998-08-28,https://web.archive.org/web/20050211172627/http://www.minorplanetsystems.com/
+453,Reis Inc,REIS,NASDAQ,US,DATA - LAND AND PROPERTY,delisted,exited,2007-11-30,http://web.archive.org/web/20180102221216/https://www.reis.com/
+454,China Index Holdings Ltd (CIH),CIH,NASDAQ,CN,DATA - LAND AND PROPERTY,delisted,exited,2019-06-21,https://web.archive.org/web/20110202205145/http://chinaindex.com/
+455,Navtech Inc,NAVH,OTCBB,CA,MAP,delisted,exited,1993-01-29,http://web.archive.org/web/20100812090528/http://www.navtech.aero/
+456,Wireless Data Solutions Inc (later SSHT S&T Group),SSHT,OTC,US,ASSET TRACKING,listed,held,2007-08-13,http://web.archive.org/web/20020601175643/http://wirelessdatasolutions.com:80/
+457,"GPS Industries, Inc. (formerly Inforetech)",GPSN,OTCBB,US,DEVICE,delisted,exited,2000-01-27,http://web.archive.org/web/20080724220551/http://gpsindustries.com/
+458,ProLink Holdings Corp. (ProLink Solutions),PLKH,OTCBB,US,DEVICE,delisted,exited,2005-12-23,http://web.archive.org/web/20100330044316/http://www.prolinksolutions.com:80/
+459,Holux Technology Inc.,3431,TPEX,TW,DEVICE,delisted,exited,2006-07-19,http://web.archive.org/web/20171130093351/http://www.holux.com:80/
+461,Traqueur SA,ALTRA,EURONEXT,FR,ASSET TRACKING,delisted,exited,2007-04-12,https://web.archive.org/web/20130131025009/http://www.traqueur.fr/
+472,"Shaanxi Meihang Digital Surveying (Group) Co., Ltd (陕西煤航数码测绘, *ST数码)",600700,SHG,CN,DATA - EO - AERIAL IMAGERY,delisted,exited,1996-04-30,
+473,Peace Map Holding Ltd (天下圖控股),00402,HKG,HK,GEOSPATIAL SOFTWARE,delisted,exited,2013-10-02,http://web.archive.org/web/20181007005610/http://www.peacemap.com.hk/
+475,Hyundai Autonet (현대오토넷),042100,KOSPI,KR,DEVICE,delisted,exited,2002-07-26,http://web.archive.org/web/20010401135450/http://www.hyundai-autonet.com:80/
+476,XLoad (엑스로드),074140,KOSDAQ,KR,DEVICE,delisted,exited,2006-08-01,
+477,THE MIDONG (더미동),161570,KOSDAQ,KR,DATA - PERCEPTION,delisted,exited,2013-11-13,http://web.archive.org/web/20211227030545/http://urive.co.kr/
+488,Gocab Software S.A.,CAB,BVB,RO,LOCATION BASED SERVICES,delisted,exited,2021-12-09,https://gocab.ro
+489,"Ljdy Technology Development Co.,Ltd. (德毅科技)",832170,NEEQ,CN,GEOSPATIAL SOFTWARE,delisted,exited,2016-08-24,
+491,经纬测绘 (辽宁经纬测绘规划建设股份有限公司),838010,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,delisted,exited,2017-06-09,http://www.ln-map.com/
+492,"Beijing Digsur Technology Co., Ltd. (北京帝测科技股份有限公司)",831016,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,delisted,exited,2016-04-18,http://web.archive.org/web/20180330172313/http://digsur.com/
+495,挪瑞科技 (挪瑞科技),834970,NEEQ,CN,MAP,delisted,exited,2018-03-30,http://www.inuorui.com/
+504,Hunan Botong Information (湖南博通信息股份有限公司),871023,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,delisted,exited,2019-07-29,
+507,广东邦鑫勘测科技股份有限公司 (邦鑫勘测),831607,NEEQ,CN,DATA - SURVEYING - TERRESTRIAL,delisted,exited,2016-03-29,
+508,上海海积信息科技股份有限公司 (海积信息),833521,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2015-12-30,
+510,广东科维北斗电子股份有限公司 (科维北斗),836289,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2017-06-12,http://web.archive.org/web/20160527134855/http://www.kovan.com.cn/
+511,广东新时空科技股份有限公司 (ST新时空),837008,NEEQ,CN,LOCATION BASED SERVICES,delisted,exited,2018-06-11,http://www.xskgps.com/
+512,陕西诺维北斗信息科技股份有限公司 (诺维北斗),837281,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2019-06-28,https://www.nwbd.net/
+516,南京优那特测绘数据工程股份有限公司 (ST优那特),870646,NEEQ,CN,GEOSPATIAL SOFTWARE,delisted,exited,2020-04-24,
+518,南京北斗城际在线信息股份有限公司 (北斗城际),871072,NEEQ,CN,INTELLIGENT TRANSPORT SYSTEMS,delisted,exited,2017-06-08,
+520,北京七维航测科技股份有限公司 (七维航测),430088,NEEQ,CN,DATA - EO - AERIAL IMAGERY,delisted,exited,2011-11-30,https://web.archive.org/web/20170102022845/http://www.sdi-china.com/
+521,福建特力惠信息科技股份有限公司 (特力惠),833465,NEEQ,CN,GEOSPATIAL SOFTWARE,delisted,exited,2021-12-16,http://www.teleware.cn/
+522,北京讯腾智慧科技股份有限公司 (讯腾智科),835097,NEEQ,CN,"POSITIONING, NAVIGATION AND TIMING",delisted,exited,2016-06-08,
+534,"EDD COMPANY CO., LTD (이디디컴퍼니(주))",052650,KOSDAQ,KR,DEVICE,delisted,exited,2001-12-18,https://web.archive.org/web/20140516191521/http://jaty.co.kr/
+535,"UTX CO.,LTD. ((주)유티엑스)",045880,KOSDAQ,KR,DEVICE,delisted,exited,2002-02-07,https://web.archive.org/web/20070527110029/http://www.utx.co.kr/
+536,"GENESISNRD CO.,LTD ((주)제네시스엔알디)",052640,KOSDAQ,KR,DEVICE,delisted,exited,2001-07-31,
+763,Aerometrex Limited,AMX,ASX,,DATA - EO - AERIAL IMAGERY,listed,held,2019-12-02,https://www.aerometrex.com.au/
+764,IQGeo Group Plc,IQG,LSE,,NETWORK MODELING,delisted,exited,2011-06-01,https://www.iqgeo.com/
+765,Nearmap Ltd,NEA,ASX,,DATA - EO - AERIAL IMAGERY,delisted,exited,2012-11-01,https://www.nearmap.com/
+766,Ikegps Group Ltd,IKE,ASX,,NETWORK MODELING,listed,held,2016-11-01,https://ikegps.com/
+767,Bentley Systems Inc - Ordinary Shares - Class B,BSY,NASDAQ,,BIM,listed,held,2020-09-01,https://www.bentley.com/
+768,Fugro NV - Ordinary Shares - New,F3DC,FRA,,DATA - SURVEYING - HYDROGRAPHIC,listed,held,2002-03-01,https://www.fugro.com/
+769,Beijing Supermap Software Co Ltd - Ordinary Shares - Class A,300036,SHE,,GEOSPATIAL SOFTWARE,listed,held,2009-12-01,https://www.supermap.com/en-us/
+770,Maxar Technologies Inc,MAXR,TSE,,DATA - EO - SATELLITE - LEGACY,delisted,exited,2000-07-12,https://web.archive.org/web/20240104084654/https://www.maxar.com/
+772,AgEagle Aerial Systems Inc.,UAVS,AMEX,,DATA - EO - DRONE,listed,held,2014-01-02,https://eaglenxt.com/
+774,Planet Labs PBC - Ordinary Shares - Class A,PL,NYSE,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2021-04-01,https://www.planet.com/
+777,XTI Aerospace Inc.,XTIA,NASDAQ,,ASSET TRACKING,listed,exited,2014-04-09,https://xtiaerospace.com/
+780,Pointerra Limited,3DP,ASX,,DATA - LIDAR,listed,held,2016-07-12,https://www.pointerra.com/
+782,Rand Worldwide Inc,RWWI,OTC,,BIM,listed,held,1996-10-01,https://www.randworldwide.com/
+784,mapinfo,maps,OTHER,US,GEOSPATIAL SOFTWARE,listed,exited,1994-02-01,https://www.precisely.com/
+786,MapsPeople AS,MAPS,CSE,,INDOOR,delisted,exited,2021-06-02,https://www.mapspeople.com
+787,ProStar Holdings Inc.,MAPS,CVE,,NETWORK MODELING,listed,held,2010-05-03,https://prostarcorp.com/
+788,Maptelligent Inc,MAPT,OTC,,INDOOR,listed,exited,2018-07-02,https://maptelligent.com
+789,Geospatial Corp,GSPH,OTC,,INDOOR,listed,exited,2008-03-25,http://web.archive.org/web/20151231232946/http://www.geospatialcorporation.com:80/
+790,Intermap Technologies Corp. - Ordinary Shares - Class A,IMP,TSE,,DATA - EO - AERIAL IMAGERY,listed,held,2004-07-08,https://www.intermap.com/
+792,Garmin Ltd,GRMN,NYSE,,DEVICE,listed,held,2000-12-01,http://www.garmin.com/de-CH
+793,BlackSky Technology Inc - Ordinary Shares - Class A,BKSY,NYSE,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2019-12-20,https://blacksky.com/
+798,sanborn,san,OTHER,US,MAP,listed,exited,1950-01-01,https://sanborn.com/
+801,Spire Global Inc - Ordinary Shares - Class A,SPIR,NYSE,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2020-11-03,http://spire.com
+802,Satellogic Inc - Ordinary Shares - Class A,SATL,NASDAQ,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2021-03-26,https://satellogic.com/
+825,Kudan Inc.,4425,TYO,,AUTONOMOUS SYSTEMS,listed,held,2018-12-20,https://www.kudan.io/
+828,UrtheCast Corp,UR,TSE,,DATA - EO - SATELLITE - NEW SPACE,listed,exited,2014-02-03,https://web.archive.org/web/20190104062418/https://www.urthecast.com/
+830,Telenav Inc,TNAV,NASDAQ,,LOCATION BASED SERVICES,delisted,exited,2010-05-13,https://www.telenav.com/
+831,"Oceaneering International, Inc.",OII,NYSE,,DATA - SURVEYING - HYDROGRAPHIC,listed,held,1975-11-03,https://www.oceaneering.com/
+832,SeeWay.ai Co. Ltd. - Ordinary Shares - Class A,002405,SHE,,AUTONOMOUS SYSTEMS,listed,held,2010-05-03,https://www.seewayai.com
+842,Satrec Initiative Co Ltd,099320,KOSDAQ,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2008-06-02,https://www.satreci.com/
+843,Fleetmatics Group PLC,FLTX,NYSE,,ASSET TRACKING,delisted,exited,2012-10-04,https://web.archive.org/web/20140102070512/http://www.fleetmatics.com:80/
+854,Matterport Inc - Ordinary Shares - Class A,MTTR,NASDAQ,,INDOOR,delisted,exited,2021-02-02,https://matterport.com
+856,Pasco Corporation,9232,TYO,,HD MAP,delisted,exited,2001-12-07,https://www.pasco.co.jp/eng/
+859,Rolta India Ltd.,ROLTA,NSE,,GEOSPATIAL SOFTWARE,delisted,exited,1999-01-01,http://web.archive.org/web/20160402021906/http://www.rolta.com/
+860,SGL Resources Ltd.,526544,BSE,,GEOSPATIAL SOFTWARE,listed,held,2008-12-21,https://www.sgligis.com/
+861,C.E. Info Systems Ltd.,MAPMYINDIA,NSE,,MAP,listed,held,2021-12-21,https://www.mapmyindia.com/
+862,Zenrin Co. Ltd.,9474,TYO,,HD MAP,listed,held,2001-12-03,https://www.zenrin.co.jp/
+863,Ridings Consulting Engineers India Ltd.,541151,BSE,,CONSULTANCY,delisted,exited,2018-03-01,http://web.archive.org/web/20100706042329/http://ridingsindia.com:80/
+864,Ceinsys Tech Ltd.,538734,BSE,,CONSULTANCY,listed,held,2014-10-01,
+865,Cyient Ltd.,CYIENT,NSE,,CONSULTANCY,listed,held,2014-05-22,https://www.cyient.com/
+866,Genesys International Corp. Ltd.,GENESYS,NSE,,PUBLIC SAFETY & EMERGENCY LOCATION,listed,held,2003-10-29,https://www.igenesys.com/
+868,Luokung Technology Corp,LKCO,NASDAQ,,HD MAP,delisted,exited,2018-09-13,https://web.archive.org/web/20240112093454/https://www.luokung.com/
+870,Geovis Technology Co Ltd - Ordinary Shares - Class A,688568,SHG,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2020-07-08,https://www.geovis.com.cn/
+871,Beijing Bdstar Navigation Co. Ltd. - Ordinary Shares - Class A,002151,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2007-08-13,https://www.bdstar.com/
+872,Beijing Navigation Control Technology Co. Ltd. - Ordinary Shares - Class A,688282,SHG,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2022-03-18,https://www.bitnavi.cn/
+873,North Navigation Control Technology Co Ltd - Ordinary Shares - Class A,600435,SHG,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2005-07-06,http://bfdh.norincogroup.com.cn/
+874,Zhengyuan Geomatics Group Co. Ltd. - Ordinary Shares - Class A,688509,SHG,,CONSULTANCY,listed,held,2021-06-30,http://www.geniuses.com.cn/
+875,Guangzhou Hi-Target Navigation Tech Co Ltd - Ordinary Shares - Class A,300177,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2011-02-15,https://www.hi-target.com.cn
+876,Mobileye B.V.,MBLY,NYSE,,AUTONOMOUS SYSTEMS,delisted,exited,2014-08-01,https://www.mobileye.com/
+877,NextNav Inc,NN,NASDAQ,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2021-10-29,http://www.nextnav.com
+879,Asia Air Survey Co. Ltd,9233,TYO,,DATA - EO - AERIAL IMAGERY,listed,held,2001-12-07,https://www.ajiko.co.jp/
+880,OSI Geospatial,OSI,OTHER,CA,SHORTENING THE KILL CHAIN,listed,exited,1998-06-30,http://web.archive.org/web/20090226154549/http://www.osigeospatial.com:80/
+881,Topcon Corporation,7732,TYO,,DATA - SURVEYING - TERRESTRIAL,delisted,exited,2001-12-07,https://www.topcon.com/
+882,Faro Technologies Inc.,FARO,NASDAQ,,DATA - LIDAR,delisted,exited,1997-09-18,https://web.archive.org/web/20250613183515/https://www.faro.com/
+883,Imagesat International (I.S.I) Ltd,ISI,TLV,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2022-02-02,https://imagesatintl.com/
+885,Shanghai Huace Navigation Technology Ltd - Ordinary Shares - Class A,300627,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2017-03-21,https://www.chcnav.com/
+886,Autodesk Inc.,ADSK,NASDAQ,,BIM,listed,held,1985-06-28,https://www.autodesk.com/
+888,Trimble Inc,TRMB,NASDAQ,,DATA - SURVEYING - TERRESTRIAL,listed,held,1990-07-02,http://www.trimble.com
+890,Cardno Limited,CDD,ASX,,CONSULTANCY,delisted,exited,2004-06-03,https://web.archive.org/web/20161220085910/http://www.cardno.com/en-au/Pages/Home.aspx
+892,TomTom N.V.,TOM2,EURONEXT,,HD MAP,listed,held,2005-05-27,https://www.tomtom.com/
+893,1Spatial PLC,SPA,LSE,,GEOSPATIAL SOFTWARE,delisted,exited,2005-06-21,http://web.archive.org/web/20221220011757/https://1spatial.com/
+896,Globalstar Inc.,GSAT,NASDAQ,,DEVICE,listed,held,2006-11-09,http://globalstar.com
+898,China Spacesat Co. Ltd - Ordinary Shares - Class A,600118,SHG,,"POSITIONING, NAVIGATION AND TIMING",listed,held,1997-09-08,
+900,Catapult Sports Ltd,CAT,ASX,,DEVICE,listed,held,2014-12-14,https://www.catapult.com
+906,Arway Corporation,ARWY,CNSX,,INDOOR,listed,held,2022-10-31,https://www.arway.ai/
+907,Ouster Inc - Ordinary Shares - Class A,OUST,NASDAQ,,DATA - LIDAR,listed,held,2020-10-09,https://ouster.com/
+908,Velodyne Lidar Inc,VLDR,NASDAQ,,DATA - LIDAR,delisted,exited,2018-10-26,https://web.archive.org/web/2021/https://velodynelidar.com/
+909,Innoviz Technologies Ltd,INVZ,NASDAQ,,DATA - LIDAR,listed,held,2020-06-29,https://www.innoviz.tech/
+910,Cepton Inc,CPTN,NASDAQ,,DATA - LIDAR,delisted,exited,2021-03-25,https://www.cepton.com/
+912,AEye Inc - Ordinary Shares - Class A,LIDR,NASDAQ,,DATA - LIDAR,listed,held,2021-01-11,https://www.aeye.ai/
+913,Luminar Technologies Inc - Ordinary Shares - Class A,LAZR,NASDAQ,,DATA - LIDAR,delisted,exited,2020-12-02,https://web.archive.org/web/20241228011734/https://www.luminartech.com/
+915,Terran Orbital Corp - Ordinary Shares - Class A,LLAP,NYSE,,DATA - EO - SATELLITE - NEW SPACE,delisted,exited,2021-04-23,https://terranorbital.com/
+918,Mobileye Global Inc - Ordinary Shares - Class A,MBLY,NASDAQ,,AUTONOMOUS SYSTEMS,listed,held,2022-10-26,https://www.mobileye.com/
+919,MDA Space Ltd.,MDA,TSE,,DATA - EO - SATELLITE - LEGACY,listed,held,2021-04-14,https://mda.space/
+925,GeoJunxion N.V.,GOJXN,EURONEXT,,ANALYTICS,delisted,exited,2021-02-02,http://web.archive.org/web/20221210085841/https://www.geojunxion.com/
+928,OHB SE,OHB,FRA,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2001-12-28,https://www.ohb.de/
+932,Beijing Piesat Information Technology Co. Ltd. - Ordinary Shares - Class A,688066,SHG,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2019-07-22,https://www.piesat.cn/
+933,Boustead Singapore Limited,F9D,SGX,,GEOSPATIAL SOFTWARE,listed,held,2001-02-01,https://boustead.sg/
+935,GomSpace Group AB,GOMX,STO,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2016-06-16,https://gomspace.com/
+937,NexTech AR Solutions Corp,NTAR,NEO,,SPATIAL COMPUTING,listed,held,2018-11-12,https://www.nextechar.com/
+938,TuSimple Holdings Inc - Ordinary Shares - Class A,TSP,NASDAQ,,AUTONOMOUS SYSTEMS,delisted,exited,2021-04-15,https://web.archive.org/web/20230102084013/https://www.tusimple.com/
+939,Embark Technology Inc - Ordinary Shares - Class A,EMBK,NASDAQ,,AUTONOMOUS SYSTEMS,listed,exited,2021-03-05,https://web.archive.org/web/20220603163850/https://embarktrucks.com/
+940,Aurora Innovation Inc - Ordinary Shares - Class A,AUR,NASDAQ,,AUTONOMOUS SYSTEMS,listed,held,2021-05-10,http://aurora.tech/
+941,Bayanat.ai,BAYANAT,OTHER,AE,CONSULTANCY,listed,exited,2022-10-31,
+944,Microvision Inc.,MVIS,NASDAQ,,DATA - LIDAR,listed,held,1996-08-27,https://microvision.com/
+945,Hesai Group - ADR,HSAI,NASDAQ,,DATA - LIDAR,listed,held,2023-02-09,https://www.hesaitech.com/
+954,PTC Inc,PTC,NASDAQ,,BIM,listed,held,1989-12-08,http://www.ptc.com
+957,Aeva Technologies Inc,AEVA,NASDAQ,,DATA - LIDAR,listed,held,2020-02-27,https://www.aeva.com/
+970,Drone Volt,ALDRV,EURONEXT,,DATA - EO - DRONE,listed,held,2016-01-13,https://www.dronevolt.com
+971,Tonner Drones,ALTD,EURONEXT,,DATA - EO - DRONE,listed,exited,2013-07-02,https://tonnerdrones.com/
+972,Droneshield Limited,DRO,ASX,,DATA - EO - DRONE,listed,held,2016-01-22,https://www.droneshield.com/
+974,Rocketdna Ltd.,RKT,ASX,,DATA - EO - DRONE,listed,held,2018-06-22,https://www.rocketdna.com/
+975,Drone Services USA Inc,DSUS,OTC,,DATA - EO - DRONE,listed,exited,2015-04-29,
+976,Droneacharya Aerial Innovations Ltd.,543713,BSE,,DATA - EO - DRONE,listed,held,2022-12-23,https://droneacharya.com
+977,Drone Guarder Inc,DRNG,OTC,,DATA - EO - DRONE,listed,exited,2014-09-04,http://web.archive.org/web/20190103131246/http://droneguarder.com/
+979,Chengdu Spaceon Electronics Co Ltd - Ordinary Shares - Class A,002935,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2018-09-18,https://www.elecspn.com/
+989,CXApp Inc - Ordinary Shares - Class A,CXAI,NASDAQ,,INDOOR,listed,held,2021-02-04,https://cxapp.com/
+995,PGS ASA,PGS,OSL,,DATA - SURVEYING - HYDROGRAPHIC,delisted,exited,2000-01-03,http://web.archive.org/web/20181227055546/https://www.pgs.com/
+998,TGS ASA,TGS,OSL,,DATA - SURVEYING - HYDROGRAPHIC,listed,held,2010-06-24,https://www.tgs.com/
+999,RedPlanet Berhad,0479,KLS,,CONSULTANCY,listed,held,2020-08-04,https://redplanet-solutions.com/
+1000,Beijing UniStrong Science & Technology Co - Ordinary Shares - Class A,002383,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2010-04-02,https://www.unistrong.com/
+1006,Swissnet Group AG,MLBMD,EURONEXT,,ANALYTICS,delisted,exited,2021-02-12,https://beaconsmind.com
+1010,Aurora Mobile Ltd - ADR,JG,NASDAQ,,LOCATION BASED SERVICES,listed,held,2018-07-25,https://www.jiguang.cn/
+1013,Windar Photonics Plc,WPHO,LSE,,DATA - LIDAR,listed,held,2015-03-30,https://windarphotonics.com/
+1014,Embention Sistemas Inteligentes S.A.,ALUAV,EURONEXT,,DATA - EO - DRONE,listed,held,2023-03-03,https://www.embention.com/
+1017,Fukui Computer Holdings Inc.,9790,TYO,,BIM,listed,held,2006-02-10,https://hd.fukuicompu.co.jp/
+1020,Beijing StarNeto Technology Co Ltd - Ordinary Shares - Class A,002829,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,held,2016-12-13,https://www.starneto.com
+1021,Vanjee Technology Co Ltd - Ordinary Shares - Class A,300552,SHE,,DATA - LIDAR,listed,held,2016-10-21,https://www.wanji.net.cn/en/
+1024,Zwsoft Co.Ltd.(Guangzhou) - Ordinary Shares - Class A,688083,SHG,,BIM,listed,held,2021-03-11,https://www.zwsoft.com
+1027,NanJing Inst of Surveying Mapping & Geotec Invst Co. Ltd. - Ordinary Shares - Class A,300826,SHE,,DATA - SURVEYING - TERRESTRIAL,listed,held,2020-04-03,
+1028,Optigis S.A.,OPI,WAR,,GEOSPATIAL SOFTWARE,listed,held,2021-08-17,https://www.optigis.pl/
+1029,Quanergy Systems Inc,QNGYQ,OTC,,DATA - LIDAR,delisted,exited,2022-02-08,http://web.archive.org/web/20220601105053/https://quanergy.com/
+1031,Ituran Location And Control Ltd.,ITRN,NASDAQ,,ASSET TRACKING,listed,held,2005-09-27,https://www.ituran.com/
+1032,TrackX Holdings Inc,TKX.H,CVE,,ASSET TRACKING,delisted,exited,2016-08-12,https://web.archive.org/web/20210105074439/https://trackx.com/
+1033,Track Group Inc,TRCK,OTC,,PUBLIC SAFETY & EMERGENCY LOCATION,listed,held,2005-08-19,https://trackgrp.com/
+1034,Near Intelligence Inc,NIR,NASDAQ,,,delisted,exited,2023-03-23,
+1035,Sorted Group Holdings Plc,SORT,LSE,,ANALYTICS,listed,held,2018-03-22,https://sorted.com
+1036,Location Based Technologies Inc,LBAS,OTC,,DEVICE,listed,held,2007-03-07,https://locationbasedtech.com/
+1038,Teamo Productions HQ Ltd.,533048,BSE,,DATA - SURVEYING - TERRESTRIAL,listed,held,2009-01-30,
+1040,GiveMePower Corp.,GMPW,OTC,,BIM,listed,exited,1998-03-02,http://web.archive.org/web/20081217090042/http://www.givemepower.com:80/
+1046,Shenzhen Roadrover Technology Co Ltd - Ordinary Shares - Class A,002813,SHE,,AUTONOMOUS SYSTEMS,listed,held,2016-10-12,
+1052,Hanoi Cadastral Survey JSC,DCH,OTHER,VN,DATA - SURVEYING - TERRESTRIAL,listed,held,2020-07-01,
+1053,Sai Micro Electronics Inc - Ordinary Shares - Class A,300456,SHE,,"POSITIONING, NAVIGATION AND TIMING",listed,exited,2015-05-14,http://web.archive.org/web/20200130171948/http://www.navgnss.com:80/
+1054,Indie Semiconductor Inc - Ordinary Shares - Class A,INDI,NASDAQ,,DATA - LIDAR,listed,held,2021-06-11,https://www.indie.inc/
+1056,Union of Survey & Construction JSC,USC,OTHER,VN,DATA - SURVEYING - TERRESTRIAL,listed,held,2020-11-23,http://web.archive.org/web/20200103031445/http://usco.vn/
+1057,Red Cat Holdings Inc,RCAT,NASDAQ,,DATA - EO - DRONE,listed,held,2005-05-24,https://redcat.red/
+1058,Ideaforge Technology Ltd.,IDEAFORGE,NSE,,DATA - EO - DRONE,listed,held,2023-07-10,https://www.ideaforgetech.com/
+1059,EQ Inc,EQ,CVE,,ANALYTICS,listed,held,2013-09-06,https://eqworks.com/
+1062,Scanway S.A.,SCW,WAR,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2023-10-11,https://scanway.pl/
+1070,Kraken Robotics Inc,PNG,CVE,,DATA - SURVEYING - HYDROGRAPHIC,listed,held,2013-09-24,https://www.krakenrobotics.com/
+1082,Genesis AI Corp,AIG,CNSX,,ANALYTICS,listed,held,2023-07-28,https://www.genesisaicorp.com/
+1119,Brightline Interactive Inc.,BTLN,NASDAQ,,SPATIAL COMPUTING,listed,held,2021-07-01,https://www.brightlineinteractive.com/
+1120,Wearable Devices Ltd,WLDS,NASDAQ,,SPATIAL COMPUTING,listed,held,2022-09-13,https://www.wearabledevices.co.il/
+1129,DeepSpatial Inc,DSAI,CNSX,,ANALYTICS,listed,exited,2021-03-04,https://www.deepspatial.ai/
+1157,SpotLite360 IOT Solutions Inc,LITE,CNSX,,INDOOR,delisted,exited,2022-12-07,https://spotlite360.com/
+1158,Veris Ltd,VRS,ASX,,DATA - SURVEYING - TERRESTRIAL,listed,held,2011-12-11,https://www.veris.com.au/
+1159,SPACE42,SPACE42,OTHER,AE,CONSULTANCY,listed,held,2024-10-01,https://www.space42.ai
+1162,Digital Globe,DGI,OTHER,US,DATA - EO - SATELLITE - LEGACY,listed,exited,2009-05-01,https://web.archive.org/web/20140101000426/http://www.digitalglobe.com/
+1172,Aerospace CH UAV Co Ltd - Ordinary Shares - Class A,002389,SHE,,DATA - EO - DRONE,listed,held,2010-04-13,
+1177,Quartix Technologies Plc,QTX,LSE,,LOCATION BASED SERVICES,listed,held,2014-11-05,https://www.quartix.com/
+1184,Terra Drone Corporation,278A,TYO,,DATA - EO - DRONE,listed,held,2024-11-29,https://terra-drone.net/global/
+1186,GeoEye Inc,GEOY,NASDAQ,,DATA - EO - SATELLITE - LEGACY,delisted,exited,2006-04-03,http://web.archive.org/web/20130607105521/http://geoeye.com/
+1187,Orbimage,ORBM,OTHER,US,DATA - EO - SATELLITE - LEGACY,listed,exited,2000-01-03,http://web.archive.org/web/20051231224205/http://www.orbimage.com:80/
+1194,BIMobject AB,BIM,STO,,BIM,listed,held,2014-01-14,https://www.bimobject.com/
+1206,Synspective Inc.,290A,TYO,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2024-12-19,https://synspective.com
+1207,Leica Geosystems,LGSN,OTHER,CH,DATA - SURVEYING - TERRESTRIAL,listed,exited,2000-07-12,https://leica-geosystems.com
+1221,Dynamic Map Platform Co. Ltd.,336A,TYO,,HD MAP,listed,held,2025-03-27,
+1222,Geoprima Solusi Tbk PT,GPSO,IDX,,DATA - SURVEYING - TERRESTRIAL,listed,held,2021-09-07,https://www.geoprima.co.id/
+1231,GB Group plc,GBG,LSE,,DATA - MISC,listed,held,1999-12-30,https://www.gbgplc.com/
+1243,ComNav Technology Ltd. - Ordinary Shares - Class A,688592,SHG,,SEMICONDUCTOR,listed,held,2023-08-16,https://www.comnavtech.com/
+1255,Life360 Inc.,LIF,NASDAQ,,LOCATION BASED SERVICES,listed,held,2024-06-05,https://www.life360.com/
+1258,Via Transportation Inc. - Ordinary Shares- Class A,VIA,NYSE,,LOCATION BASED SERVICES,listed,held,2025-09-12,http://www.ridewithvia.com
+1260,Lindsay Corporation,LNN,NYSE,,PRECISION AGRICULTURE,listed,held,2007-01-01,http://www.lindsay.com/
+1297,TeleAtlas,TA,OTHER,NL,MAP,listed,exited,2005-11-18,http://web.archive.org/web/20050830050714/http://www.teleatlas.com:80/
+1309,Cosol Limited,COS,ASX,,CONSULTANCY,listed,held,2020-01-24,https://cosol.global/
+1317,Suntech SA,SUN,WAR,,CONSULTANCY,listed,held,2012-12-31,https://www.suntech.pl/
+1339,Wejo Group Ltd,WEJO,NASDAQ,,,delisted,exited,2021-03-15,https://web.archive.org/web/20231228165143/https://www.wejo.com/
+1340,Location Sciences Group PLC,LSAI,LSE,,,delisted,exited,2017-09-11,https://www.locationsciences.ai
+1341,Global UAV Technologies Ltd,UAV.X,CNSX,,DATA - EO - DRONE,listed,held,2017-04-18,https://www.globaluavtech.com
+1343,Institute for Q-shu Pioneers of Space Inc,5595,TYO,,DATA - EO - SATELLITE - NEW SPACE,delisted,exited,2023-12-06,https://i-qps.net/
+1353,Robosense Technology Co. Ltd.,2498,HKG,,DATA - LIDAR,listed,held,2024-01-05,https://www.robosense.ai
+1355,Wir Asia Tbk PT,WIRG,IDX,,SPATIAL COMPUTING,listed,held,2022-04-04,https://wir.group/en/
+1356,Glodon Company Limited - Ordinary Shares - Class A,002410,SHE,,BIM,listed,held,2010-05-25,https://www.glodon.com/en/
+1361,Autonavi Hldgs Shs Sponsored American Deposit Receipt Repr 4 Shs,AMAP,NASDAQ,,MAP,delisted,exited,2010-07-02,http://web.archive.org/web/20131230185338/http://www.autonavi.com:80/
+1373,Irobot Corp,IRBT,NASDAQ,,AUTONOMOUS SYSTEMS,delisted,exited,2015-09-16,https://www.irobot.com/
+1377,QPS Holdings Inc,464A,TYO,,DATA - EO - SATELLITE - NEW SPACE,listed,held,2025-11-27,https://i-qps.net/
+1386,HawkEye 360 Inc.,HAWK,NYSE,,SHORTENING THE KILL CHAIN,listed,held,2026-05-07,https://www.he360.com/
+1397,Tsky Co Ltd,6784,TPEX,,DEVICE,listed,held,2020-11-18,https://www.tsky.com.tw/
