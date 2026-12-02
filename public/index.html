@@ -1,147 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PurePlay Market Briefing</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 32px;
-      background: #f4f6f8;
-      color: #17202a;
-    }
-
-    header {
-      background: #102a43;
-      color: white;
-      padding: 28px;
-      border-radius: 12px;
-      margin-bottom: 24px;
-    }
-
-    button {
-      padding: 10px 18px;
-      margin-right: 8px;
-      border: 0;
-      border-radius: 6px;
-      cursor: pointer;
-      background: #1976d2;
-      color: white;
-      font-weight: bold;
-    }
-
-    button.active {
-      background: #0d47a1;
-    }
-
-    #status {
-      margin: 18px 0;
-      color: #52606d;
-    }
-
-    article {
-      background: white;
-      padding: 28px;
-      border-radius: 12px;
-      box-shadow: 0 2px 8px #00000012;
-      overflow-x: auto;
-    }
-
-    pre {
-      white-space: pre-wrap;
-      font-family: Arial, sans-serif;
-      line-height: 1.55;
-    }
-
-    a {
-      color: #1976d2;
-    }
+    body{font-family:Arial,sans-serif;max-width:1100px;margin:auto;padding:28px;background:#f4f6f8;color:#17202a}
+    header,article{background:white;border-radius:12px;padding:24px;margin-bottom:20px;box-shadow:0 2px 10px #0001}
+    header{background:#102a43;color:white}button{padding:10px 16px;margin-right:8px;border:0;border-radius:6px;background:#1976d2;color:white;font-weight:bold;cursor:pointer}button.active{background:#0d47a1}#status{color:#52606d;margin:16px 0}pre{white-space:pre-wrap;font:15px/1.55 Arial,sans-serif}
   </style>
 </head>
 <body>
-  <header>
-    <h1>PurePlay Market Briefing</h1>
-    <p>Evidence-linked daily and weekly market research briefings.</p>
-  </header>
-
-  <div>
-    <button id="dailyButton" class="active" onclick="loadBriefing('daily')">
-      Daily Briefing
-    </button>
-
-    <button id="weeklyButton" onclick="loadBriefing('weekly')">
-      Weekly Summary
-    </button>
-  </div>
-
-  <div id="status">Loading latest briefing...</div>
-
-  <article>
-    <pre id="briefing"></pre>
-  </article>
-
+  <header><h1>PurePlay Market Briefing</h1><p>Evidence-linked daily and weekly market research.</p></header>
+  <button id="daily" class="active">Daily Briefing</button><button id="weekly">Weekly Summary</button>
+  <div id="status">Loading...</div><article><pre id="content"></pre></article>
   <script>
-    const repo = "rmkenv/pureplay";
-
-    function setActive(kind) {
-      document.getElementById("dailyButton")
-        .classList.toggle("active", kind === "daily");
-
-      document.getElementById("weeklyButton")
-        .classList.toggle("active", kind === "weekly");
+    const repo='rmkenv/pureplay';
+    const status=document.getElementById('status');
+    const content=document.getElementById('content');
+    async function load(kind){
+      document.getElementById('daily').classList.toggle('active',kind==='daily');
+      document.getElementById('weekly').classList.toggle('active',kind==='weekly');
+      status.textContent='Loading latest '+kind+' briefing...'; content.textContent='';
+      try{
+        const r=await fetch('https://api.github.com/repos/'+repo+'/contents/output/'+kind);
+        if(!r.ok) throw new Error('No briefing has been generated yet.');
+        const files=(await r.json()).filter(x=>x.name.endsWith('.md')).sort((a,b)=>b.name.localeCompare(a.name));
+        if(!files.length) throw new Error('No briefing has been generated yet.');
+        const latest=files[0]; const text=await (await fetch(latest.download_url)).text();
+        status.textContent='Latest '+kind+' briefing: '+latest.name; content.textContent=text;
+      }catch(e){status.textContent=e.message;}
     }
-
-    async function loadBriefing(kind) {
-      setActive(kind);
-
-      const status = document.getElementById("status");
-      const briefing = document.getElementById("briefing");
-
-      status.textContent = "Loading latest briefing...";
-      briefing.textContent = "";
-
-      try {
-        const directoryUrl =
-          `https://api.github.com/repos/${repo}/contents/output/${kind}`;
-
-        const directoryResponse = await fetch(directoryUrl);
-
-        if (!directoryResponse.ok) {
-          throw new Error("No briefing directory found.");
-        }
-
-        const files = await directoryResponse.json();
-
-        const markdownFiles = files
-          .filter(file => file.name.endsWith(".md"))
-          .sort((a, b) => b.name.localeCompare(a.name));
-
-        if (!markdownFiles.length) {
-          status.textContent = "No briefing has been generated yet.";
-          return;
-        }
-
-        const latest = markdownFiles[0];
-        const contentResponse = await fetch(latest.download_url);
-
-        if (!contentResponse.ok) {
-          throw new Error("Could not load the latest briefing.");
-        }
-
-        const content = await contentResponse.text();
-
-        status.textContent = `Latest ${kind} briefing: ${latest.name}`;
-        briefing.textContent = content;
-      } catch (error) {
-        status.textContent = "Unable to load briefing.";
-        briefing.textContent = error.message;
-      }
-    }
-
-    loadBriefing("daily");
+    document.getElementById('daily').onclick=()=>load('daily');
+    document.getElementById('weekly').onclick=()=>load('weekly');
+    load('daily');
   </script>
 </body>
 </html>

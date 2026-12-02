@@ -1,7 +1,3 @@
 {
-  "functions": {
-    "api/run/[kind].ts": {
-      "maxDuration": 300
-    }
-  }
+  "functions": { "api/run/[kind].ts": { "maxDuration": 300 } }
 }
