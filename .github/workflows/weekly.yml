@@ -36,7 +36,7 @@ jobs:
 
           OLLAMA_TIMEOUT_MS: "60000"
           BATCH_SIZE: "40"
-          MAX_COMPANIES: "5"
+          MAX_COMPANIES: "3"
           COMPANY_CONCURRENCY: "3"
           NEWS_LOOKBACK_HOURS: "192"
           RETENTION_DAYS: "90"
