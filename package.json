@@ -2,6 +2,7 @@
   "name": "pureplay-market-briefing",
   "private": true,
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
     "dev": "vercel dev",
     "typecheck": "tsc --noEmit",
