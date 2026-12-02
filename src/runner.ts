@@ -1,11 +1,20 @@
 import { stocks, env } from "./config.js";
-import { filings, news, companyFeed } from "./sources.js";
+import {
+  filings,
+  news,
+  companyFeed,
+} from "./sources.js";
 import { summarize } from "./ollama.js";
 import { buildNewsletter } from "./newsletter.js";
+import {
+  getPriceSummaries,
+} from "./prices.js";
 import { put, list, remove } from "./github.js";
 import type { Stock, Source } from "./types.js";
+import type { PriceSummary } from "./prices.js";
 
-const iso = () => new Date().toISOString().slice(0, 10);
+const iso = () =>
+  new Date().toISOString().slice(0, 10);
 
 const escapeMarkdown = (value: string) =>
   value.replaceAll("|", "\\|");
@@ -17,7 +26,8 @@ async function processCompany(
   total: number
 ) {
   console.log(
-    `[${position}/${total}] Starting ${stock.company} (${stock.ticker})`
+    `[${position}/${total}] Starting ` +
+      `${stock.company} (${stock.ticker})`
   );
 
   let coverage = "";
@@ -25,7 +35,12 @@ async function processCompany(
 
   const results = await Promise.allSettled([
     filings(stock),
-    news(stock, kind === "weekly" ? 192 : env.newsHours),
+    news(
+      stock,
+      kind === "weekly"
+        ? 192
+        : env.newsHours
+    ),
     companyFeed(stock),
   ]);
 
@@ -71,7 +86,8 @@ async function processCompany(
   }
 
   console.log(
-    `[${position}/${total}] Completed ${stock.ticker} — ${sources.length} sources`
+    `[${position}/${total}] Completed ` +
+      `${stock.ticker} — ${sources.length} sources`
   );
 
   return {
@@ -82,9 +98,12 @@ async function processCompany(
   };
 }
 
-export async function run(kind: "daily" | "weekly") {
+export async function run(
+  kind: "daily" | "weekly"
+) {
   const date = iso();
   const total = stocks.length;
+
   const packets: Awaited<
     ReturnType<typeof processCompany>
   >[] = [];
@@ -96,11 +115,25 @@ export async function run(kind: "daily" | "weekly") {
       `concurrency=${env.concurrency}`
   );
 
-  for (let i = 0; i < stocks.length; i += env.batchSize) {
-    const batch = stocks.slice(i, i + env.batchSize);
+  for (
+    let i = 0;
+    i < stocks.length;
+    i += env.batchSize
+  ) {
+    const batch = stocks.slice(
+      i,
+      i + env.batchSize
+    );
 
-    for (let j = 0; j < batch.length; j += env.concurrency) {
-      const group = batch.slice(j, j + env.concurrency);
+    for (
+      let j = 0;
+      j < batch.length;
+      j += env.concurrency
+    ) {
+      const group = batch.slice(
+        j,
+        j + env.concurrency
+      );
 
       const results = await Promise.all(
         group.map((stock, index) =>
@@ -117,9 +150,29 @@ export async function run(kind: "daily" | "weekly") {
       completed += results.length;
 
       console.log(
-        `Progress: ${completed}/${total} companies completed`
+        `Progress: ${completed}/${total} ` +
+          `companies completed`
       );
     }
+  }
+
+  let prices: PriceSummary[] = [];
+
+  if (kind === "weekly") {
+    console.log(
+      "Collecting weekly price data..."
+    );
+
+    prices = await getPriceSummaries(
+      stocks,
+      env.concurrency
+    );
+
+    console.log(
+      `Collected price data for ` +
+        `${prices.filter((p) => p.available).length}/` +
+        `${prices.length} companies`
+    );
   }
 
   const title =
@@ -167,7 +220,8 @@ _Generated ${new Date().toISOString()}. Research aid only; not investment advice
 
 ${sections}`;
 
-  const briefingPath = `output/${kind}/${date}.md`;
+  const briefingPath =
+    `output/${kind}/${date}.md`;
 
   await put(
     briefingPath,
@@ -181,12 +235,15 @@ ${sections}`;
 
   if (kind === "weekly") {
     try {
-      const newsletter = await buildNewsletter(
-        packets,
-        date
-      );
+      const newsletter =
+        await buildNewsletter(
+          packets,
+          prices,
+          date
+        );
 
-      newsletterPath = `output/newsletter/${date}.md`;
+      newsletterPath =
+        `output/newsletter/${date}.md`;
 
       await put(
         newsletterPath,
@@ -194,7 +251,9 @@ ${sections}`;
         `docs: add newsletter draft for ${date}`
       );
 
-      console.log(`Saved ${newsletterPath}`);
+      console.log(
+        `Saved ${newsletterPath}`
+      );
     } catch (error) {
       console.error(
         "Newsletter generation failed:",
@@ -220,9 +279,12 @@ async function prune(
   folder: "daily" | "weekly" | "newsletter"
 ) {
   const cutoff =
-    Date.now() - env.retentionDays * 86400000;
+    Date.now() -
+    env.retentionDays * 86400000;
 
-  const files = await list(`output/${folder}`);
+  const files = await list(
+    `output/${folder}`
+  );
 
   for (const file of files) {
     const match = file.name.match(
@@ -247,24 +309,24 @@ async function prune(
           headers: {
             Authorization:
               `Bearer ${process.env.GITHUB_TOKEN}`,
-            "X-GitHub-Api-Version": "2022-11-28",
+            "X-GitHub-Api-Version":
+              "2022-11-28",
           },
         }
       );
 
       if (!response.ok) {
         throw new Error(
-          `GitHub metadata request failed: ${response.status}`
+          `GitHub request failed: ${response.status}`
         );
       }
 
-      const metadata = (await response.json()) as {
-        sha: string;
-      };
+      const metadata =
+        (await response.json()) as {
+          sha: string;
+        };
 
       await remove(file.path, metadata.sha);
-
-      console.log(`Removed expired file: ${file.path}`);
     } catch (error) {
       console.error(
         `Retention failed for ${file.path}:`,
@@ -281,9 +343,9 @@ if (process.argv[1]?.endsWith("runner.ts")) {
       : "daily";
 
   run(kind)
-    .then((result) => {
-      console.log("Run complete:", result);
-    })
+    .then((result) =>
+      console.log("Run complete:", result)
+    )
     .catch((error) => {
       console.error(error);
       process.exit(1);
