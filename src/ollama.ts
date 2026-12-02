@@ -1,6 +1,17 @@
-import type { CompanyPacket } from './types.js'; import { env } from './config.js';
-export async function summarize(packet: CompanyPacket, kind: 'daily'|'weekly'): Promise<string> {
-  const base=process.env.OLLAMA_BASE_URL?.replace(/\/$/,''); if (!base) throw new Error('OLLAMA_BASE_URL is not configured');
-  const prompt=`You are an evidence-first public markets research editor. Write a concise ${kind} briefing for this company. Do not invent facts, prices, outcomes, or causal claims. Distinguish filings from news. If sources are weak or missing, say so. Include: What happened; Why it may matter to the vertical; Risks/questions; Source links. Company: ${packet.stock.company} (${packet.stock.ticker}), exchange ${packet.stock.exchange}, country ${packet.stock.country}, vertical ${packet.stock.vertical}. Filing coverage: ${packet.filingCoverage}. Evidence:\n${packet.sources.map((s,i)=>`[${i+1}] ${s.kind.toUpperCase()} ${s.title} | ${s.publishedAt||'undated'} | ${s.url}\n${s.snippet||''}`).join('\n')}`;
-  const controller=new AbortController(); const timer=setTimeout(()=>controller.abort(),env.ollamaTimeout); try { const r=await fetch(`${base}/api/generate`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({model:process.env.OLLAMA_MODEL||'qwen2.5:14b',prompt,stream:false,options:{temperature:0.1}}),signal:controller.signal}); if(!r.ok) throw new Error(`Ollama ${r.status}: ${await r.text()}`); const j=await r.json() as {response:string}; return j.response?.trim()||'No model response.'; } finally { clearTimeout(timer); }
+const headers: Record<string, string> = {
+  "content-type": "application/json",
+};
+
+if (process.env.OLLAMA_API_KEY) {
+  headers.Authorization = `Bearer ${process.env.OLLAMA_API_KEY}`;
 }
+
+const response = await fetch(`${base}/api/generate`, {
+  method: "POST",
+  headers,
+  body: JSON.stringify({
+    model: process.env.OLLAMA_MODEL || "qwen2.5:14b",
+    prompt,
+    stream: false,
+  }),
+});
