@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: weekly-market-briefing
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -33,12 +37,11 @@ jobs:
           OLLAMA_API_KEY: ${{ secrets.OLLAMA_API_KEY }}
           OLLAMA_MODEL: ${{ secrets.OLLAMA_MODEL }}
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
-          PRICE_SYMBOL_MAP_JSON: ${{ secrets.PRICE_SYMBOL_MAP_JSON }}
 
           OLLAMA_TIMEOUT_MS: "60000"
           BATCH_SIZE: "40"
           COMPANY_CONCURRENCY: "3"
-          MAX_COMPANIES: "5"
+          MAX_COMPANIES: ${{ vars.MAX_COMPANIES || '5' }}
           NEWS_LOOKBACK_HOURS: "192"
           RETENTION_DAYS: "90"
 
