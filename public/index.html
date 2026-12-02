@@ -12,7 +12,7 @@
 </head>
 <body>
   <header><h1>PurePlay Market Briefing</h1><p>Evidence-linked daily and weekly market research.</p></header>
-  <button id="daily" class="active">Daily Briefing</button><button id="weekly">Weekly Summary</button><button id="newsletter">Newsletter Draft</button>
+  <button id="daily" class="active">Daily Briefing</button><button id="weekly">Weekly Summary</button>
   <div id="status">Loading...</div><article><pre id="content"></pre></article>
   <script>
     const repo='rmkenv/pureplay';
@@ -21,7 +21,6 @@
     async function load(kind){
       document.getElementById('daily').classList.toggle('active',kind==='daily');
       document.getElementById('weekly').classList.toggle('active',kind==='weekly');
-      document.getElementById('newsletter').classList.toggle('active',kind==='newsletter');
       status.textContent='Loading latest '+kind+' briefing...'; content.textContent='';
       try{
         const r=await fetch('https://api.github.com/repos/'+repo+'/contents/output/'+kind);
@@ -34,7 +33,6 @@
     }
     document.getElementById('daily').onclick=()=>load('daily');
     document.getElementById('weekly').onclick=()=>load('weekly');
-    document.getElementById('newsletter').onclick=()=>load('newsletter');
     load('daily');
   </script>
 </body>
