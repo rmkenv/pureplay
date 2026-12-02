@@ -8,8 +8,7 @@ This repository generates evidence-linked daily and weekly Markdown briefings fo
 - SEC EDGAR: recent filings for matched U.S. issuers.
 - Google News RSS: recent news links.
 - `config/filing-feeds.json`: optional authoritative non-U.S. filing feeds.
-- Ollama: evidence-constrained summaries and newsletter drafting with optional API-key authentication.
-- Agent loop: plans a task per company, collects filings/news/prices, verifies source coverage, ranks materiality, remembers source history, and publishes reviewable Markdown.
+- Ollama: evidence-constrained summaries with optional API-key authentication.
 - GitHub Actions: daily and weekly schedules.
 - GitHub: Markdown storage and 90-day retention.
 - Vercel: read-only display at the root URL; it does not trigger jobs.
@@ -19,7 +18,7 @@ This repository generates evidence-linked daily and weekly Markdown briefings fo
 Add these under repository Settings → Secrets and variables → Actions:
 
 ```text
-GITHUB_TOKEN            Built-in Actions token; grant workflow Contents write permission
+BRIEFING_GITHUB_TOKEN   GitHub token with Contents read/write
 OLLAMA_BASE_URL         https://ollama.com for Ollama Cloud
 OLLAMA_API_KEY          Ollama API key for cloud inference
 OLLAMA_MODEL            Model available to the Ollama account
@@ -62,8 +61,6 @@ The generated files are stored as:
 ```text
 output/daily/YYYY-MM-DD.md
 output/weekly/YYYY-MM-DD.md
-output/newsletter/YYYY-MM-DD.md
-state/agent-state.json
 ```
 
 This is a research and editorial aid, not investment advice. Review the weekly file before publishing.
