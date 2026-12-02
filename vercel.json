@@ -1,7 +1,7 @@
 {
-  "functions": { "api/run/[kind].ts": { "maxDuration": 300 } },
-  "crons": [
-    { "path": "/api/dispatch/daily", "schedule": "0 13 * * *" },
-    { "path": "/api/dispatch/weekly", "schedule": "0 14 * * 1" }
-  ]
+  "functions": {
+    "api/run/[kind].ts": {
+      "maxDuration": 300
+    }
+  }
 }
