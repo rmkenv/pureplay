@@ -1,0 +1,42 @@
+name: Generate market briefing
+
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: daily or weekly
+        required: true
+        default: daily
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - run: npm install
+
+      - name: Generate and commit briefing
+        env:
+          GITHUB_TOKEN: ${{ secrets.BRIEFING_GITHUB_TOKEN }}
+          GITHUB_OWNER: ${{ github.repository_owner }}
+          GITHUB_REPO: ${{ github.event.repository.name }}
+          GITHUB_BRANCH: ${{ github.ref_name }}
+
+          OLLAMA_BASE_URL: ${{ secrets.OLLAMA_BASE_URL }}
+          OLLAMA_MODEL: ${{ secrets.OLLAMA_MODEL }}
+          OLLAMA_TIMEOUT_MS: ${{ secrets.OLLAMA_TIMEOUT_MS }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+
+          BATCH_SIZE: ${{ vars.BATCH_SIZE }}
+          COMPANY_CONCURRENCY: ${{ vars.COMPANY_CONCURRENCY }}
+          NEWS_LOOKBACK_HOURS: ${{ vars.NEWS_LOOKBACK_HOURS }}
+          RETENTION_DAYS: ${{ vars.RETENTION_DAYS }}
+
+        run: npm run run:${{ github.event.inputs.kind }}
