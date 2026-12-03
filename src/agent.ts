@@ -10,7 +10,7 @@ export function createResearchPlan(kind: 'daily' | 'weekly', state: AgentState):
     stock,
     kind,
     priority: state.runs.length === 0 || !Object.keys(state.seenSources).length ? 'high' : 'normal',
-    reason: state.runs.length === 0 ? 'Initial universe scan' : 'Check for new filings, news, and market changes',
+    reason: state.runs.length === 0 ? `Initial universe scan for stocks.csv vertical: ${stock.vertical}` : `Check new filings, news, prices, and material developments for stocks.csv vertical: ${stock.vertical}`,
   })).sort((a, b) => (a.priority === 'high' ? -1 : 1) - (b.priority === 'high' ? -1 : 1));
 }
 
@@ -30,7 +30,7 @@ export async function runResearchAgent(kind: 'daily' | 'weekly') {
         let text = '';
         try { text = await summarize({ stock: evidence.stock, sources: evidence.sources, filingCoverage: evidence.coverage }, kind); }
         catch (error) { text = '**Automated summary unavailable.** ' + String(error) + '\n\nEvidence count: ' + evidence.sources.length; }
-        console.log('Agent completed [' + (i + j + index + 1) + '/' + plan.length + '] ' + evidence.stock.ticker + ' confidence=' + verification.confidence + ' score=' + materialityScore(evidence.sources, evidence.price));
+        console.log('Agent completed [' + (i + j + index + 1) + '/' + plan.length + '] ' + evidence.stock.ticker + ' vertical=' + evidence.stock.vertical + ' confidence=' + verification.confidence + ' score=' + materialityScore(evidence.sources, evidence.price));
         return { ...evidence, text, confidence: verification.confidence, verification };
       }));
       packets.push(...results);
