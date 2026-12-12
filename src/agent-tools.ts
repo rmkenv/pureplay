@@ -1,5 +1,6 @@
 import { filings, news, companyFeed } from './sources.js';
 import { getPriceSummary } from './prices.js';
+import { env } from './config.js';
 import type { Stock, Source } from './types.js';
 import type { PriceSummary } from './prices.js';
 
@@ -9,7 +10,7 @@ export type CollectedEvidence = { stock: Stock; sources: Source[]; coverage: str
 export async function executeResearchTask(task: ResearchTask): Promise<CollectedEvidence> {
   const results = await Promise.allSettled([
     filings(task.stock),
-    news(task.stock, task.kind === 'weekly' ? 192 : 30),
+    news(task.stock, task.kind === 'weekly' ? Math.max(env.newsHours, 168) : env.newsHours),
     companyFeed(task.stock),
     task.kind === 'weekly' ? getPriceSummary(task.stock) : Promise.resolve(undefined),
   ]);

@@ -35,15 +35,23 @@ export async function run(kind: 'daily' | 'weekly') {
   const highConfidence = result.packets.filter(packet => packet.confidence === 'high').length;
   const markdown = `${title} — ${result.date}\n\n_Generated ${new Date().toISOString()}. Research aid only; not investment advice._\n\n_Agent plan: ${result.plan.length} research tasks. Verified high-confidence packets: ${highConfidence}._\n\n${result.packets.map(renderPacket).join('\n---\n\n')}`;
   const path = `output/${kind}/${result.date}.md`;
+  const failures: string[] = [];
   await put(path, markdown, `docs: add ${kind} briefing for ${result.date}`);
   if (kind === 'weekly') {
-    const newsletter = await buildNewsletter(result.packets, result.prices, result.date);
-    await put(`output/newsletter/${result.date}.md`, newsletter, `docs: add newsletter draft for ${result.date}`);
+    // A newsletter failure (usually an LLM timeout) must not discard the briefing run or skip saving state.
+    try {
+      const newsletter = await buildNewsletter(result.packets, result.prices, result.date);
+      await put(`output/newsletter/${result.date}.md`, newsletter, `docs: add newsletter draft for ${result.date}`);
+    } catch (error) {
+      failures.push('newsletter');
+      console.error('Newsletter generation failed:', error);
+    }
     await prune('newsletter');
   }
   await put('state/agent-state.json', JSON.stringify(result.state, null, 2) + '\n', 'chore: update research agent state');
   await prune(kind);
   console.log(`Saved ${path}; ${result.packets.length} companies; ${result.prices.length} price summaries`);
+  if (failures.length) throw new Error(`Briefing and state were saved, but these steps failed: ${failures.join(', ')}`);
   return { kind, date: result.date, path, companies: result.packets.length };
 }
 

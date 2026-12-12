@@ -6,10 +6,11 @@ import { verifyEvidence, type VerifiedPacket } from './verify.js';
 import { materialityScore } from './ranking.js';
 
 export function createResearchPlan(kind: 'daily' | 'weekly', state: AgentState): ResearchTask[] {
-  return [...stocks].map(stock => ({
+  const initial = state.runs.length === 0 || !Object.keys(state.seenSources).length;
+  return [...stocks].map((stock): ResearchTask => ({
     stock,
     kind,
-    priority: state.runs.length === 0 || !Object.keys(state.seenSources).length ? 'high' : 'normal',
+    priority: initial ? 'high' : 'normal',
     reason: state.runs.length === 0 ? `Initial universe scan for stocks.csv vertical: ${stock.vertical}` : `Check new filings, news, prices, and material developments for stocks.csv vertical: ${stock.vertical}`,
   })).sort((a, b) => (a.priority === 'high' ? -1 : 1) - (b.priority === 'high' ? -1 : 1));
 }

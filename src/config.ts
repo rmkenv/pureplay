@@ -11,4 +11,4 @@ const missingVertical = lines.filter(row => !row[headers.indexOf('vertical')] &&
 if (missingVertical.length) throw new Error(`config/stocks.csv has ${missingVertical.length} listed company row(s) without a vertical.`);
 const maxCompanies = Math.max(0, Number(process.env.MAX_COMPANIES || 0));
 export const stocks = maxCompanies ? listedStocks.slice(0, maxCompanies) : listedStocks;
-export const env = { batchSize: Math.max(1,Number(process.env.BATCH_SIZE || 40)), concurrency: Math.max(1,Number(process.env.COMPANY_CONCURRENCY || 3)), newsHours: Number(process.env.NEWS_LOOKBACK_HOURS || 30), retentionDays: Number(process.env.RETENTION_DAYS || 90), ollamaTimeout: Number(process.env.OLLAMA_TIMEOUT_MS || 60000) };
+export const env = { batchSize: Math.max(1,Number(process.env.BATCH_SIZE || 40)), concurrency: Math.max(1,Number(process.env.COMPANY_CONCURRENCY || 3)), newsHours: Number(process.env.NEWS_LOOKBACK_HOURS || 30), retentionDays: Number(process.env.RETENTION_DAYS || 90), ollamaTimeout: Number(process.env.OLLAMA_TIMEOUT_MS || 60000), newsletterTimeout: Number(process.env.NEWSLETTER_TIMEOUT_MS || 600000) };

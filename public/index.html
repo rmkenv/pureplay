@@ -18,16 +18,16 @@
     const repo='rmkenv/pureplay';
     const status=document.getElementById('status');
     const content=document.getElementById('content');
-    async function load(kind){
+    async function load(kind,fallback){
       document.getElementById('daily').classList.toggle('active',kind==='daily');
       document.getElementById('weekly').classList.toggle('active',kind==='weekly');
       document.getElementById('newsletter').classList.toggle('active',kind==='newsletter');
       status.textContent='Loading latest '+kind+' briefing...'; content.textContent='';
       try{
         const r=await fetch('https://api.github.com/repos/'+repo+'/contents/output/'+kind);
-        if(!r.ok) throw new Error('No briefing has been generated yet.');
+        if(!r.ok){ if(fallback) return load(fallback); throw new Error('No '+kind+' briefing has been generated yet.'); }
         const files=(await r.json()).filter(x=>x.name.endsWith('.md')).sort((a,b)=>b.name.localeCompare(a.name));
-        if(!files.length) throw new Error('No briefing has been generated yet.');
+        if(!files.length){ if(fallback) return load(fallback); throw new Error('No '+kind+' briefing has been generated yet.'); }
         const latest=files[0]; const text=await (await fetch(latest.download_url)).text();
         status.textContent='Latest '+kind+' briefing: '+latest.name; content.textContent=text;
       }catch(e){status.textContent=e.message;}
@@ -35,7 +35,7 @@
     document.getElementById('daily').onclick=()=>load('daily');
     document.getElementById('weekly').onclick=()=>load('weekly');
     document.getElementById('newsletter').onclick=()=>load('newsletter');
-    load('daily');
+    load('daily','weekly');
   </script>
 </body>
 </html>
